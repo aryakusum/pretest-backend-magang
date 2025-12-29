@@ -1,0 +1,15 @@
+com\tabeldata\magang\tokoonline\model\DetailTransaksi.class
+com\tabeldata\magang\tokoonline\controller\KeranjangController.class
+com\tabeldata\magang\tokoonline\service\KeranjangService.class
+com\tabeldata\magang\tokoonline\service\BarangService.class
+com\tabeldata\magang\tokoonline\AplikasiTokoOnline.class
+com\tabeldata\magang\tokoonline\config\DataAwal.class
+com\tabeldata\magang\tokoonline\service\TransaksiService.class
+com\tabeldata\magang\tokoonline\model\Barang.class
+com\tabeldata\magang\tokoonline\controller\BarangController.class
+com\tabeldata\magang\tokoonline\repository\BarangRepository.class
+com\tabeldata\magang\tokoonline\repository\TransaksiRepository.class
+com\tabeldata\magang\tokoonline\controller\TransaksiController.class
+com\tabeldata\magang\tokoonline\model\Transaksi.class
+com\tabeldata\magang\tokoonline\repository\KeranjangRepository.class
+com\tabeldata\magang\tokoonline\model\Keranjang.class
